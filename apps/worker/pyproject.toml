@@ -9,6 +9,7 @@ dependencies = [
     "mistralai-workflows[mistralai]>=4.0.2,<5.0.0",
     "pydantic>=2.14.1",
     "structlog>=25.5.0",
+    "mistralai-agents>=1.1,<2",
 ]
 
 [dependency-groups]
